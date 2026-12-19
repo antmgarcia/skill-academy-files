@@ -1,0 +1,23 @@
+{
+  "skill_name": "summarising-meetings",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here are my notes from today's roadmap sync, can you write them up? launch -> 14th?? priya ok w/ it. pricing pg copy needs redo.. someone. legal re: new terms?? who",
+      "expected_output": "Three sections. Decision: launch moves to the 14th. Action item 'Redo pricing page copy' with Owner: ?. Open question about who follows up with legal. No invented names or dates.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "What did we agree in this meeting and who's doing what? (transcript attached)",
+      "expected_output": "Uses the skill even though the word 'summary' never appears. Every action item has an owner field and a due field.",
+      "files": ["evals/files/standup-transcript.txt"]
+    },
+    {
+      "id": 3,
+      "prompt": "Write an agenda for Thursday's planning meeting.",
+      "expected_output": "Does not use the skill: an agenda is not a summary.",
+      "files": []
+    }
+  ]
+}
