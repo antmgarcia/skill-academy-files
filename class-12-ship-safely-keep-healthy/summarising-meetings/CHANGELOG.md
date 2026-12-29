@@ -5,8 +5,10 @@
 - Version recorded in `metadata`.
 
 ## 1.1
-- Added `references/team-format.md`, `scripts/check_summary.py` and `assets/summary-template.md`.
+- A name followed by a question ("Sam to check?") is a proposed owner: write "Owner: Sam?".
 - Empty sections now say "No decisions recorded."
+- Dates stay as the notes say them.
+- Added `references/team-format.md`, `scripts/check_summary.py`, `assets/summary-template.md` and `evals/`.
 
 ## 1.0
 - First version: decisions, action items, open questions.

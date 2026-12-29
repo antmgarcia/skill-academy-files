@@ -1,6 +1,6 @@
-# Class 12 · Ship it safely and keep it healthy
+# Class 12 · Ship it safely
 
-**Get the files:** [download every class as a zip](https://github.com/antmgarcia/skill-academy-files/archive/refs/heads/main.zip), or copy just this folder. A skill folder here can also be installed with Skill Radar: paste its GitHub link in Install skills.
+**Get the files:** [download this class (zip)](https://github.com/antmgarcia/skill-academy-files/releases/latest/download/class-12-ship-safely-keep-healthy.zip), or [every class](https://github.com/antmgarcia/skill-academy-files/releases/latest/download/skill-academy-files.zip). A skill folder here can also be installed with Skill Radar: paste its GitHub link in Install skills.
 
 **The specimen in this class:** Version 1.2: reviewed, versioned in `metadata`, with a changelog.
 

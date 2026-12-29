@@ -1,6 +1,6 @@
 # Class 5 · The body
 
-**Get the files:** [download every class as a zip](https://github.com/antmgarcia/skill-academy-files/archive/refs/heads/main.zip), or copy just this folder. A skill folder here can also be installed with Skill Radar: paste its GitHub link in Install skills.
+**Get the files:** [download this class (zip)](https://github.com/antmgarcia/skill-academy-files/releases/latest/download/class-05-the-body.zip), or [every class](https://github.com/antmgarcia/skill-academy-files/releases/latest/download/skill-academy-files.zip). A skill folder here can also be installed with Skill Radar: paste its GitHub link in Install skills.
 
 **The specimen in this class:** Body restructured: steps, rules, one example, gotchas.
 
@@ -10,6 +10,8 @@
 - [ ] **Go further:** Write three test cases now (normal, something missing, tricky), each with observable checks such as "every action has an owner or Owner: ?".
 
 **Out of scope:** keep a list of the jobs this skill must not grow into (follow-up emails, tracker updates). Each is another skill.
+
+**About dates:** the video uses "write dates as year, month, day" to show a default instead of a menu. It's an example, not a line in this skill. From class 6, our skill keeps dates as the notes say them. Pick the default that suits your work, and write only one.
 
 ## Builder notes
 

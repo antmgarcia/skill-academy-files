@@ -17,6 +17,6 @@ description: >
 `<type>` is one of: feat, fix, docs, refactor, test, chore.
 
 ## Rules
-- Subject in the imperative: "Add export", not "Added export" or "Adds export".
+- After `<type>: `, start with an imperative verb: "feat: add export", not "feat: added export" or "feat: adds export".
 - No full stop at the end of the subject.
 - The body explains why. The diff already shows what.

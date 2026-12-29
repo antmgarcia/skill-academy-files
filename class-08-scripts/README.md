@@ -1,6 +1,6 @@
 # Class 8 · `scripts/`
 
-**Get the files:** [download every class as a zip](https://github.com/antmgarcia/skill-academy-files/archive/refs/heads/main.zip), or copy just this folder. A skill folder here can also be installed with Skill Radar: paste its GitHub link in Install skills.
+**Get the files:** [download this class (zip)](https://github.com/antmgarcia/skill-academy-files/releases/latest/download/class-08-scripts.zip), or [every class](https://github.com/antmgarcia/skill-academy-files/releases/latest/download/skill-academy-files.zip). A skill folder here can also be installed with Skill Radar: paste its GitHub link in Install skills.
 
 **The specimen in this class:** `scripts/check_summary.py`: under 200 words, every action item has an owner and a due field.
 
@@ -11,7 +11,9 @@ Run `python3 scripts/check_summary.py <summary file>` on any summary.
 - [ ] **Do this:** Pick one exact step; ask Claude to write a small checking script in `scripts/` with messages that say what to fix; add "run it, don't read it, fix what it reports" to the body; test one passing and one failing input.
 - [ ] **Go further:** Write the script yourself with exit codes 0/1/2, test it on a missing file, and pre-approve just that one command with `allowed-tools`.
 
-**Extending the checker:** v1 also checked the order of the three sections and dates in `YYYY-MM-DD` form (or "Due: ?"). Add a check only when a run shows the need.
+**Extending the checker:** it could also check the order of the three sections, or that no section is empty. Add a check only when a run shows the need.
+
+**Why step 5 still says "Count the words":** it makes the agent aim for a short first draft. The script decides whether the summary passes.
 
 ## Builder notes
 
